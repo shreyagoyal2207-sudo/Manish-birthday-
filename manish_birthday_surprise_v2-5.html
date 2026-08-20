@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7dce8">
+<title>For Manish ❤️</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;scroll-behavior:smooth}
+body{overflow-x:hidden;color:#563b49;font-family:Georgia,"Times New Roman",serif;background:
+radial-gradient(circle at 10% 10%,#fff 0,transparent 28%),
+radial-gradient(circle at 90% 85%,rgba(220,204,246,.55),transparent 32%),
+linear-gradient(135deg,#fff4f8,#f9e3ec 48%,#eee7f8)}
+#floaters{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.f{position:absolute;bottom:-30px;opacity:0;animation:floatUp linear infinite;color:#dc7e9f}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0) scale(.8);opacity:0}12%{opacity:.65}85%{opacity:.35}100%{transform:translate(var(--x),-115vh) rotate(220deg) scale(1.1);opacity:0}}
+#app{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:18px 12px}
+.page{width:min(700px,100%);display:none}
+.page.active{display:block;animation:enter .65s cubic-bezier(.2,.8,.2,1)}
+@keyframes enter{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+.card{position:relative;text-align:center;overflow:hidden;padding:34px 23px 27px;border:1px solid rgba(255,255,255,.82);
+border-radius:31px;background:rgba(255,255,255,.57);backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);
+box-shadow:0 25px 75px rgba(105,63,88,.14),inset 0 1px rgba(255,255,255,.9)}
+.card:before{content:"";position:absolute;width:190px;height:190px;right:-85px;top:-100px;border-radius:50%;background:rgba(255,255,255,.38)}
+.badge{display:inline-block;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.62);font:600 10px Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#9a687d;margin-bottom:17px}
+h1,h2{position:relative;margin:0 0 20px;color:#633e51;line-height:1.1;letter-spacing:-1px}
+h1{font-size:clamp(34px,9vw,58px)}h2{font-size:clamp(28px,7.5vw,44px)}
+.accent{color:#d56d93}
+p{position:relative;max-width:590px;margin:0 auto 18px;font-size:clamp(16px,4.3vw,19px);line-height:1.78;white-space:pre-line}
+.visual{height:145px;display:grid;place-items:center;margin:0 auto 13px}
+.cake{position:relative;width:125px;height:100px;margin-top:22px}
+.cake div{position:absolute}.base{left:0;right:0;bottom:0;height:34px;border-radius:9px 9px 15px 15px;background:linear-gradient(#f4abc2,#df7d9f);box-shadow:0 10px 24px #c8799729}
+.top{left:12px;right:12px;bottom:29px;height:34px;border-radius:9px;background:linear-gradient(#ffd1df,#f29db8)}
+.icing{left:13px;right:13px;bottom:52px;height:11px;border-radius:9px;background:#fff8fb}
+.candle{left:54px;bottom:62px;width:18px;height:28px;border-radius:5px;background:#fff;border:1px solid #edd4de}
+.flame{left:58px;bottom:88px;width:11px;height:19px;border-radius:70% 30% 70% 30%;background:#f7b35d;transform:rotate(10deg);animation:flicker .7s infinite alternate}
+.ch{right:-22px;top:5px;font-size:35px;animation:pulse 1.5s infinite}
+@keyframes flicker{to{transform:rotate(-7deg) scale(1.08)}}@keyframes pulse{50%{transform:scale(1.13)}}
+.peacock{font-size:72px;width:138px;height:138px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#fff9,rgba(227,216,246,.55));box-shadow:0 12px 35px #79618a18;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-7px) rotate(1deg)}}
+.question{font-size:78px;line-height:1;margin:4px 0 20px;animation:bob 2.5s infinite ease-in-out}
+@keyframes bob{50%{transform:translateY(-6px) rotate(2deg)}}
+.buttons{display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:24px}
+button{width:min(430px,100%);border:0;border-radius:999px;padding:15px 20px;color:white;cursor:pointer;
+font:700 15px Arial,sans-serif;background:linear-gradient(135deg,#d56e94,#ad7db8);box-shadow:0 11px 25px #b65c842d;
+transition:.2s transform,.2s box-shadow;touch-action:manipulation}
+button:hover{transform:translateY(-2px);box-shadow:0 15px 30px #b65c8438}button:active{transform:scale(.97)}
+.yes{display:flex;gap:12px;width:100%;justify-content:center}.yes button{max-width:190px}
+.small{font:13px/1.6 Arial,sans-serif;color:#987381;margin-top:16px}
+.quote{position:relative;max-width:580px;margin:25px auto;padding:20px;border-radius:22px;background:linear-gradient(135deg,#ffeaf2dd,#eee8f9cc);
+border:1px solid #fff;box-shadow:0 13px 32px #86536e18;font-size:clamp(18px,4.8vw,23px);line-height:1.65;color:#79465f}
+.forever{display:inline-block;color:#cd628d;font-weight:bold;font-size:clamp(26px,7vw,40px);margin:7px 0 24px;animation:glow 2s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.035);text-shadow:0 8px 28px #cd628d55}}
+.final .card{background:rgba(255,255,255,.69);box-shadow:0 30px 95px rgba(105,58,88,.18),inset 0 1px #fff}
+.signature{font:13px Arial,sans-serif;color:#9b7887;margin-top:24px}
+@media(max-width:430px){.card{padding:29px 18px 24px;border-radius:27px}p{line-height:1.68}.yes button{padding:14px 9px}}
+</style>
+</head>
+<body>
+<div id="floaters"></div>
+<main id="app">
+<section class="page active" id="p1"><div class="card">
+<div class="badge">A little birthday surprise ✨</div>
+<h1>Happy Birthday,<br><span class="accent">Meri Jaan ❤️</span></h1>
+<div class="visual"><div class="cake"><div class="flame"></div><div class="candle"></div><div class="icing"></div><div class="top"></div><div class="base"></div><div class="ch">❤️</div></div></div>
+<p>Aaj ka din mere liye bhi bohot special hai…
+Kyuki aaj ke din meri life ka ek bohot hi pyaara insaan is duniya mein aaya tha. 🥹❤️
+
+Bas aise hi humesha haste rehna…
+aur mere saath rehna. 🫶🏻</p>
+<div class="buttons"><button onclick="next(2)">Ek chhota sa surprise hai →</button></div>
+</div></section>
+
+<section class="page" id="p2"><div class="card">
+<div class="badge">A little blessing for you 🦚</div>
+<div class="visual"><div class="peacock">🦚</div></div>
+<h2>May Madhav Bless You ❤️🦚</h2>
+<p>May Madhav ji humesha tumhe apna aashirwad dein, tumhe khush rakhein aur tumhari har achhi wish poori karein. 🦚
+
+Tumhari zindagi mein hamesha sukoon, khushiyan aur pyaar rahe… aur tumhare chehre ki ye smile kabhi kam na ho. ❤️
+
+Madhav ji tumhara haath humesha pakad kar rakhein aur tumhe har buri cheez se bachayein.</p>
+<div class="buttons"><button onclick="next(3)">Aage badho 👀</button></div>
+</div></section>
+
+<section class="page" id="p3"><div class="card">
+<div class="badge">One very important question 👀</div>
+<div class="question">🥺❤️</div>
+<h2>Ek bohot important question… 👀❤️</h2>
+<p>Do you love me? 🥺</p>
+<div class="buttons"><div class="yes"><button onclick="next(4)">YES ❤️</button><button onclick="next(4)">YES ❤️</button></div></div>
+<div class="small">Dono options same hain. Answer mujhe pehle se pata hai. 😂</div>
+</div></section>
+
+<section class="page final" id="p4"><div class="card">
+<div class="badge">The answer I already knew ❤️</div>
+<h1>I Knew It. 🥹❤️</h1>
+<p>I know… I love you so much. ❤️</p>
+<p>Thank you for choosing me, for staying with me, aur meri life ka itna beautiful part banne ke liye. 🥹</p>
+<div class="quote">Humesha khush rehna meri jaan,<br>humesha mere saath rehna. 😭❤️</div>
+<p>Tum meri life ki un khoobsurat cheezon mein se ho jinke liye main genuinely thankful hoon.
+
+I hope hum dono ka ye bond, ye pagalpan, ye chhoti-chhoti fights aur phir mana lena… sab humesha aise hi rahe. 🫶🏻</p>
+<div class="forever">I love you forever and ever. ❤️♾️</div>
+<p>Happy Birthday once again, baby. 🎂❤️
+
+humesha khush rehna, mere saath rehna
+aur mujhe aise hi tang karte rehna. 😂❤️
+
+Love youuu so much,  babyyyy. 🥺❤️🫶🏻</p>
+<div class="signature">Made with lots and lots of love ❤️</div>
+</div></section>
+</main>
+<script>
+const root=document.getElementById('floaters');
+const chars=['♥','♡','✦','✧','·'];
+for(let i=0;i<32;i++){
+ const e=document.createElement('span');e.className='f';e.textContent=chars[i%chars.length];
+ e.style.left=Math.random()*100+'%';e.style.fontSize=8+Math.random()*15+'px';
+ e.style.animationDuration=8+Math.random()*12+'s';e.style.animationDelay=-Math.random()*18+'s';
+ e.style.setProperty('--x',(Math.random()-.5)*160+'px');root.appendChild(e);
+}
+function next(n){
+ document.querySelector('.page.active').classList.remove('active');
+ document.getElementById('p'+n).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+ if(n===4)celebrate();
+}
+function celebrate(){
+ for(let i=0;i<48;i++){
+  const e=document.createElement('span');e.className='f';e.textContent=i%5===0?'✦':'♥';
+  e.style.position='fixed';e.style.left=Math.random()*100+'vw';e.style.bottom='-20px';
+  e.style.fontSize=10+Math.random()*19+'px';e.style.animationDuration=3.5+Math.random()*4+'s';
+  e.style.animationDelay=Math.random()*1.1+'s';e.style.setProperty('--x',(Math.random()-.5)*280+'px');
+  e.style.zIndex=20;document.body.appendChild(e);setTimeout(()=>e.remove(),8500);
+ }
+}
+</script>
+</body>
+</html>
